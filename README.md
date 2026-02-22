@@ -6,3 +6,4 @@
 | 날짜 | 풀이 내용 | 링크 |
 | :--- | :--- | :--- |
 | 26.02.23 | 프로그래머스 Lv.1 1~5번 | [View Notebook](./codekata.ipynb) |
+| 26.02.23 | 프로그래머스 Lv.1 5~10번 | [View Notebook](./codekata.ipynb) |
